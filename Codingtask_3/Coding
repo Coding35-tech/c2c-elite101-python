@@ -5,12 +5,12 @@ def contains_digits(a_string):
             return True
     return False
 
-first = contains_dig
+first = contains_digits
 
 
-its('Hello world')
+first('Hello world')
 second = contains_digits('This is a lines function.')
-third = contain_digits ('')
+third = contains_digits ('')
 
 print('First call:', first)
 print('Second call:', second)
