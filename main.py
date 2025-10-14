@@ -15,13 +15,17 @@
 ###Your function should return the number of people who are online.
 
 
+from collections import Counter
+
 statuses = {
     "Alicia": "online",
     "Niani": "offline",
     "Shavar": "online",
 }
 
-def online_count (online):
-    for online in statuses:
-        print ('Online')
-    return True
+online_count = 0
+for online in statuses:
+    if online % 2 == 0:
+        online_count +=1
+print (online_count)
+
